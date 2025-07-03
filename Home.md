@@ -11,6 +11,7 @@ ZentauriQead es una aplicación web desarrollada en React que permite a los usua
 - **Frontend:** React + Vite  
 - **Estilos:** Tailwind CSS  
 - **Routing:** React Router DOM  
+- **Backend:** Springboot(Java)  
 
 ---
 
