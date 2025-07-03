@@ -194,7 +194,8 @@ C:.
 - Vista detallada de cada auto
 - Formulario de contacto o reserva
 - Diseño responsive
-- (En desarrollo) Login y panel administrativo
+- Login  
+- (en desarrollo) Panel administrativo
 
 ---
 
@@ -203,8 +204,8 @@ C:.
 1. Clona el repositorio:
 
 ```bash
-git clone https://github.com/tu-usuario/zentauriqead.git
-cd zentauriqead
+git clone https://github.com/CBElmer28/hd-22016-grupo6-apf3.git
+cd hd-22016-grupo6-apf3
 ```
 
 2. Instala las dependencias:
