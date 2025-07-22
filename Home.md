@@ -205,8 +205,8 @@ C:.
 1. Clona el repositorio:
 
 ```bash
-git clone https://github.com/CBElmer28/hd-22016-grupo6-apf3.git
-cd hd-22016-grupo6-apf3
+git clone https://github.com/CBElmer28/hd-22016-grupo6-pf.git
+cd hd-22016-grupo6-pf
 ```
 
 2. Instala las dependencias:
